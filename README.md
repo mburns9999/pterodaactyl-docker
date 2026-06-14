@@ -1,1 +1,1 @@
-# pterodaactyl-docker
+# pterodactyl-docker
